@@ -29,6 +29,9 @@ Created a Verilog testbench with 20 test cases.
 
 Simulation Result: All 20 test cases passed successfully.
 
+### ALU Waveform
+![ALU Waveform](waveforms/Screenshot 2026-12-21 220645.png)
+
 Project Files
 
 - "ALU_16.v" – ALU design module
