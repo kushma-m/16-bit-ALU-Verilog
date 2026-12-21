@@ -29,6 +29,15 @@ Created a Verilog testbench with 20 test cases.
 
 Simulation Result: All 20 test cases passed successfully.
 
+Learning Outcomes
+-Through this project, I gained practical experience in:
+-Designing digital circuits using Verilog HDL.
+-Understanding ALU architecture and operations.
+-Writing and debugging RTL code.
+-Developing Verilog testbenches.
+-Performing functional simulation.
+-Analyzing timing diagrams and simulation waveforms.
+
 ### ALU Waveform
 ![ALU Waveform](waveforms/Screenshot%2026-12-21%220645.png)
 
